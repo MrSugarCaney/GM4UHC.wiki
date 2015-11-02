@@ -5,4 +5,6 @@ A list of all commands available. The moderator commands require a `uhc.mod` per
 * **`/teamlist`** - Shows you a list of all the teams including their player and display colour.
 
 ### Moderators
-* **`/shout <message>`** - Shows a message enclosed by two lines filled with blue `=` characters. The default colour of the message is `AQUA` but can be altered by typing an `&` followed by the hexadecimal representation of the specific colour. A message in gold and green would look like `&6Gold and &aGreen!`.
+* **`/modmail <message>`** - Will send a message to just the moderators (with `uhc.mod` permission). The message will have a gold `>> MOD MAIL` prefix so it stands out in chat.
+* **`/shout <message>`** - Shows a message enclosed by two lines filled with blue `=` characters. The default colour of the message is `AQUA` but can be altered by typing an `&` followed by the hexadecimal representation of the specific colour. A message in gold and green would look like `&6Gold and &aGreen!`. Aliases: `/broadcast`.
+* **`/team <player 1> [player 2] ... [player n]`** - Creates a new team containing the players `player 1` through `player n` (with ![smileyface](http://www.sciweavers.org/upload/Tex2Img_1446503305/render.png)).
