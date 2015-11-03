@@ -16,7 +16,7 @@ the threshold with the team-plot.
 * **`offline-time`** (int) [def: 300] - The amount of seconds a player may be offline before dying.
 * **`warnings`** (int) [def: 3] - The amount of warnings a player may receive before dying. When there are 3 warnings, the player will die at the 3rd warning.
 * **`chunk-loading`** (boolean) [def: false] - Enables (true) or Disables (false) chunk loading.
-* **`chat.caps-allowed``** (double) [def: 0.3] - The percentage of characters in a message that are allowed to be uppercase. Surpassing this limit will automatically
+* **`chat.caps-allowed`** (double) [def: 0.3] - The percentage of characters in a message that are allowed to be uppercase. Surpassing this limit will automatically
 turn all the letters to lowercase.
 * **`chat.caps-ignore-length`** (int) [def: 4] - The size of the messages to ignore the caps filter. Great for things like AFK.
 * **`chat.censor-message`** (string) [def: I love you all <3] - When foul language is detected in a message, this will show up instead of the message.
