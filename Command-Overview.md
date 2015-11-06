@@ -21,3 +21,4 @@ A list of all commands available. The moderator commands require a `uhc.mod` per
 * **`/setlobby`** - This will set the spawn location for the lobby world. Should only be set once and is here because a normal world spawn results in getting spawned somewhere around that place.
 * **`/switch`** - Lets you switch between the lobby and the arena world.
 * **`/close`** - Closes the server for participants. All new players will automatically become spectators.
+* **`/lack`** - Shows a list of all teams that lack players.
